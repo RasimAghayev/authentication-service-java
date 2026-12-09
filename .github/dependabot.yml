@@ -10,6 +10,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
@@ -27,10 +28,10 @@ updates:
     ignore:
       # Ignore major version updates for Spring Boot (handle manually)
       - dependency-name: "org.springframework.boot:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
       # Ignore major version updates for Java (handle manually)
       - dependency-name: "org.openjdk:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
@@ -40,6 +41,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -58,6 +60,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 3
     labels:
       - "dependencies"
