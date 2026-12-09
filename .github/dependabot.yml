@@ -28,10 +28,10 @@ updates:
     ignore:
       # Ignore major version updates for Spring Boot (handle manually)
       - dependency-name: "org.springframework.boot:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
       # Ignore major version updates for Java (handle manually)
       - dependency-name: "org.openjdk:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
