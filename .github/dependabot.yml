@@ -9,8 +9,8 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
-    target-branch: "preview"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
@@ -40,8 +40,8 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
-    target-branch: "preview"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -59,8 +59,8 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
-    target-branch: "preview"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 3
     labels:
       - "dependencies"
