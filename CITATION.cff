@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "authentication-service-java"
+abstract: "Robust authentication service built with Java 17 and Maven, providing secure user authentication and authorization with JWT tokens, BCrypt password hashing, and role-based access control."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/authentication-service-java"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
