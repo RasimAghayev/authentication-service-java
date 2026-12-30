@@ -2,20 +2,24 @@ name: CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [test, preview, main]
   pull_request:
-    branches: [ main ]
+    branches: [test, preview, main]
+
+permissions:
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           java-version: '21'
           distribution: 'temurin'
           cache: maven
       - name: Build and test with Maven
-        run: mvn -B test --file pom.xml || true
+        run: mvn -B test --file pom.xml
