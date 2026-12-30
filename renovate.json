@@ -20,8 +20,7 @@
       "matchManagers": [
         "dockerfile",
         "github-actions",
-        "maven",
-        "maven-wrapper"
+        "maven"
       ],
       "enabled": false
     }
